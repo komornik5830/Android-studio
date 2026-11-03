@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- czysty pionowy layout jako glowny kontener aplikacji -->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/main"
     android:layout_width="match_parent"
@@ -7,7 +6,6 @@
     android:orientation="vertical"
     android:padding="24dp">
 
-    <!-- tytul glowny na samej gorze -->
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -17,14 +15,12 @@
         android:textSize="28sp"
         android:textStyle="bold" />
 
-    <!-- napis informacyjny nad polem do wpisywania -->
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Liczba kostek:"
         android:textSize="18sp" />
 
-    <!-- pole tekstowe gdzie user podaje ile chce kostek -->
     <EditText
         android:id="@+id/editTextLiczbaKostek"
         android:layout_width="match_parent"
@@ -33,7 +29,6 @@
         android:inputType="number"
         android:text="5" />
 
-    <!-- przycisk wywolujacy losowanie -->
     <Button
         android:id="@+id/buttonLosuj"
         android:layout_width="match_parent"
@@ -41,7 +36,6 @@
         android:layout_marginTop="16dp"
         android:text="LOSUJ" />
 
-    <!-- naglowek sekcji gdzie beda wyswietlane kostki -->
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -50,7 +44,6 @@
         android:textSize="20sp"
         android:textStyle="bold" />
 
-    <!-- grid w ktorym beda pojawiac sie kostki -->
     <GridLayout
         android:id="@+id/gridKostki"
         android:layout_width="match_parent"
@@ -61,7 +54,6 @@
         android:gravity="center"
         android:useDefaultMargins="true" />
 
-    <!-- naglowek do sekcji z wynikami liczbowymi -->
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -70,7 +62,6 @@
         android:textSize="20sp"
         android:textStyle="bold" />
 
-    <!-- pole tekstowe na same wyniki, wysrodkowane -->
     <TextView
         android:id="@+id/textViewWyniki"
         android:layout_width="match_parent"
@@ -80,7 +71,6 @@
         android:text="Wyniki pojawią się tutaj"
         android:textSize="20sp" />
 
-    <!-- przycisk do sortowania od najmniejszej -->
     <Button
         android:id="@+id/buttonRosnaco"
         android:layout_width="match_parent"
@@ -88,7 +78,6 @@
         android:layout_marginTop="10dp"
         android:text="SORTUJ ROSNĄCO" />
 
-    <!-- przycisk do sortowania od najwiekszej -->
     <Button
         android:id="@+id/buttonMalejaco"
         android:layout_width="match_parent"
