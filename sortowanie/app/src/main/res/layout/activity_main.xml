@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/tvTytul"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="Sortowanie liczb"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:id="@+id/tvOpis"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Podaj 10 liczb całkowitych:"
+        android:textSize="16sp"
+        android:layout_marginBottom="8dp" />
+
+    <EditText
+        android:id="@+id/txtLiczby"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Np. 5, 12, 3, 8, 20, 1, 15, 7, 10, 4"
+        android:inputType="text"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/btnSortuj"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sortuj"
+        android:layout_marginBottom="8dp" />
+
+    <Button
+        android:id="@+id/btnWyczysc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Wyczyść"
+        android:layout_marginBottom="20dp" />
+
+    <TextView
+        android:id="@+id/tvWynik"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Wynik sortowania:"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="12dp" />
+
+    <TextView
+        android:id="@+id/tvBlad"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textColor="#D32F2F"
+        android:textSize="14sp" />
+
+</LinearLayout>
